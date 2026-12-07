@@ -1,3 +1,9 @@
+---
+description: >-
+  This page contains a quick and a complete guide for the import of complex
+  measurement data.
+---
+
 # Complex Measurement Data Import
 
 ## Quick Guide
@@ -33,7 +39,7 @@ Two worksheets in an Excel workbook, or two CSV/text files:
 {% tab title="One combined table" %}
 Master and sub-table columns side by side. For each measurement point, one row with the master values is followed by its sub-table rows; each row fills only its own part, and the key column is filled in every row.
 
-The import still runs in two steps, both from the same table. For an example and more details, see the section [_Alternative: master and sub-table rows in one table_](complex-measurement-data-import.md#several-tests-on-one-sample) in the full guide.
+The import still runs in two steps, both from the same table. For an example and more details, see the section [_Alternative: master and sub-table rows in one table_](complex-measurement-data-import.md#alternative-master-and-sub-table-rows-in-one-table) in the full guide.
 {% endtab %}
 {% endtabs %}
 
@@ -371,8 +377,6 @@ To check the import, open _Measurement data_ on the query _(G1) Samples_ and exp
 ## Appendix: reference details
 
 ### Several tests on one sample
-
-Internal note: We're having trouble displaying multiple sievings for a single sample in a layout as a graph. We would need a bug report or feature request for this.
 
 Several PSD tests can be performed on the same sample, at different depths described by the _Offset_. They are recorded as master records with the same _Monitoring point ID_ and different offsets. In that case, add a column Offset \[cm] to the sieve sheet as well. During step 2, GeoDin uses it to attach each sieve row to the master record with the same sample and the same offset.
 
