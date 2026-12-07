@@ -9,7 +9,7 @@ This tutorial will guide you through the process of converting gINT database fil
 * Open the gINT Converter
 * Choose your gINT database. It can be either a gINT database (.gpj) or a Microsoft Access database (.mdb or .accdb)
 
-<figure><img src="../../.gitbook/assets/image (15) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (14) (1).png" alt=""><figcaption></figcaption></figure>
 
 * The conversion process will begin automatically. The gINT converter will convert the groups **PROJECT**, **LITHOLOGY**, **POINT**, and **SAMPLING** into GeoDinML format.
 
@@ -21,7 +21,7 @@ This tutorial will guide you through the process of converting gINT database fil
 
 ## Troubleshooting
 
-If the uploaded gINT database does not match the mapping schema, the gINT converter will provide information indicating which mandatory groups or parameters are missing.&#x20;
+If the uploaded gINT database does not match the mapping schema, the gINT converter will provide information indicating which mandatory groups or parameters are missing.
 
 <figure><img src="../../.gitbook/assets/2025-03-19_14-56-32.png" alt=""><figcaption></figcaption></figure>
 

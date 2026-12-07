@@ -1,4 +1,4 @@
-# Upgrade from 10 or earlier
+# Upgrade from 10 or Earlier
 
 ## Before you start
 
@@ -14,7 +14,7 @@ You will also need the installer. A download link for the installer will be sent
 
 Once downloaded, start the installation by double-clicking on the file `geodin-setup.exe`.
 
-![Start installation](<../../.gitbook/assets/1_Screen (3).jpg>)
+![Start installation](<../../.gitbook/assets/1_Screen (1).jpg>)
 
 ## Compatibility notes before you upgrade
 
@@ -28,13 +28,11 @@ Check whether either of these situations applies to your database before you sta
 **The 9998-objects-per-project limit was removed in GeoDin 10, but there is no way back down.** Once a project grows past 9998 objects, its database receives a version stamp that older GeoDin versions cannot read. A database that has crossed this threshold can no longer be opened with an older GeoDin version - plan accordingly if you share databases with sites still running an older version.
 {% endhint %}
 
-<!-- src: support/upgrade-geodin-10#compatibility-caveats -->
-
 ## 1. Licence agreement
 
 Please read the licence agreement carefully and proceed by accepting it.
 
-![Licence agreement](<../../.gitbook/assets/2_Screen (3).jpg>)
+![Licence agreement](<../../.gitbook/assets/2_Screen (1).jpg>)
 
 ## 2. GeoDin® update
 
@@ -42,7 +40,7 @@ The GeoDin® setup detects if older versions of GeoDin® (GeoDin® 9.6 and GeoDi
 
 The update process is not supported or guaranteed for older versions of GeoDin® or for GeoDin® that was not installed using the regular setup. In such cases, please contact [support@geodin.com](mailto:support@geodin.com) so that we can prepare an offer for you.
 
-![GeoDin update](<../../.gitbook/assets/3_Screen (2).jpg>)
+![GeoDin update](<../../.gitbook/assets/3_Screen (1).jpg>)
 
 Alternatively, you can also update within GeoDin by navigating to **System Configuration > Update GeoDin**, if you do not receive an automated update prompt.
 
@@ -54,7 +52,7 @@ The installation settings obtained from previous versions are summarized for you
 
 Click `<Install>` to continue.
 
-![Installation settings](<../../.gitbook/assets/4_Screen (2).jpg>)
+![Installation settings](<../../.gitbook/assets/4_Screen (1).jpg>)
 
 ## 4. Installation process
 
@@ -62,7 +60,7 @@ The installer copies files to the various directories.
 
 Please wait for it to complete.
 
-![Installation process](<../../.gitbook/assets/5_Screen (2).jpg>)
+![Installation process](<../../.gitbook/assets/5_Screen (1).jpg>)
 
 ## 5. Finish installation
 

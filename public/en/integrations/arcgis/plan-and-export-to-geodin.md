@@ -6,8 +6,6 @@ description: >-
 
 # Plan and Export to GeoDin
 
-<!-- src: loom/arcgis-2d-1 -->
-
 This first step of the integration workflow plans borehole locations as a point feature class in ArcGIS Pro, exports them to Excel, and imports them into GeoDin - so the investigation starts from one consistent, georeferenced set of locations. The walkthrough uses the demo dataset: 12 boreholes named like `BH12/CPT12`, EPSG 2232 (NAD83 / Colorado Central ftUS).
 
 {% embed url="https://www.youtube.com/watch?v=BGi4QhmIx3M&list=PLfA_dsMIot34WQYVtEluk87UsZt0hb21A&index=5" %}
@@ -16,8 +14,8 @@ This first step of the integration workflow plans borehole locations as a point 
 
 ## Requirements
 
-- ArcGIS Pro with a file geodatabase (GDB) for the project.
-- GeoDin with the target database and project already created - the import step needs an existing project to receive the records.
+* ArcGIS Pro with a file geodatabase (GDB) for the project.
+* GeoDin with the target database and project already created - the import step needs an existing project to receive the records.
 
 ### Step 1: Create a project, geodatabase, and point feature class in ArcGIS Pro
 
@@ -35,10 +33,10 @@ On the **Edit** ribbon, choose **Create**, pick the feature template for the poi
 
 Open the attribute table and complete the fields each record needs before export:
 
-- **Full location name** - the borehole name (for example, `BH12/CPT12`).
-- **Easting / Longitude** and **Northing / Latitude** - the coordinates.
-- **EPSG-code** - the coordinate reference system (for example, 2232).
-- **Status** - the investigation status.
+* **Full location name** - the borehole name (for example, `BH12/CPT12`).
+* **Easting / Longitude** and **Northing / Latitude** - the coordinates.
+* **EPSG-code** - the coordinate reference system (for example, 2232).
+* **Status** - the investigation status.
 
 Missing fields can be added with **Field: Add** in the attribute table before populating them.
 
@@ -58,8 +56,8 @@ Right-click the layer and export the attribute data to Excel. Confirm the export
 
 In GeoDin, select the project's **Objects** node and start the **Import general data** method:
 
-- On the **Data source** tab, select the exported Excel file, pick the worksheet, and enable **First row contains column names**. Check the preview.
-- On the **Parameter links** tab, set **Object type** to **Location** and link the spreadsheet columns to GeoDin parameters - or use **Load configuration** to reuse a saved mapping.
+* On the **Data source** tab, select the exported Excel file, pick the worksheet, and enable **First row contains column names**. Check the preview.
+* On the **Parameter links** tab, set **Object type** to **Location** and link the spreadsheet columns to GeoDin parameters - or use **Load configuration** to reuse a saved mapping.
 
 <figure><img src="../../.gitbook/assets/plan-and-export-to-geodin-06.png" alt=""><figcaption><p>The project's Objects node - starting point for the import</p></figcaption></figure>
 
@@ -69,7 +67,7 @@ In GeoDin, select the project's **Objects** node and start the **Import general 
 
 <figure><img src="../../.gitbook/assets/plan-and-export-to-geodin-09.png" alt=""><figcaption><p>Loading a saved import configuration</p></figcaption></figure>
 
-For the full reference on import options, see [CSV and Excel Import](../../data-collection/import/csv-and-excel-import.md).
+For the full reference on import options, see [CSV and Excel Import](../../importing-data/csv-and-excel-import/).
 
 ### Step 6: Run and verify the import
 
@@ -89,8 +87,8 @@ Open an imported borehole in GeoDin and confirm the name, coordinates, and EPSG 
 
 ## Optional settings
 
-- **Load configuration / save configuration** - after the first import, save the column mapping in GeoDin; repeat imports become a two-click operation.
-- **EPSG consistency** - keep one EPSG code across all records of an investigation; mixed codes place points in different systems.
+* **Load configuration / save configuration** - after the first import, save the column mapping in GeoDin; repeat imports become a two-click operation.
+* **EPSG consistency** - keep one EPSG code across all records of an investigation; mixed codes place points in different systems.
 
 ***
 

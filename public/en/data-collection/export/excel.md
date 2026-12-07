@@ -1,12 +1,14 @@
 ---
-description: Exporting GeoDin data tables to Excel for analysis, sharing, or as import templates
+description: >-
+  Exporting GeoDin data tables to Excel for analysis, sharing, or as import
+  templates
 ---
 
 # Excel Export
 
 GeoDin can export any data table to Excel: general data, sample tables, measurement data tables, and data sequence series. The export preserves column titles via cell formatting, so the resulting workbook is ready to read or to use as a round-trip import template.
 
-For CSV equivalents, see [CSV Export](csv-export.md). For the import side of the round-trip, see [CSV and Excel Import](../import/csv-and-excel-import.md).
+For CSV equivalents, see [CSV Export](csv-export.md). For the import side of the round-trip, see [CSV and Excel Import](../../importing-data/csv-and-excel-import/).
 
 ## Exporting a tabular view
 

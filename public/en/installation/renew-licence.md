@@ -22,7 +22,7 @@ Please re-enter your serial number.
 
 To update your GeoDin licence, either start the licence manager via the Windows Start menu and select the menu item GeoDin Licence Management or click on the desktop icon GeoDin Licence Management.
 
-<figure><img src="../.gitbook/assets/image (26) (1).png" alt=""><figcaption><p>GeoDin Licence Management</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (25) (1).png" alt=""><figcaption><p>GeoDin Licence Management</p></figcaption></figure>
 
 ### Password Entry (Optional)
 
@@ -76,11 +76,11 @@ Start the GeoDin Licence Service update by double-clicking on the GeoDinLicenceS
 
 Select the option Update GeoDin Licence Service and confirm by clicking `Next`.
 
-<figure><img src="../.gitbook/assets/image (36).png" alt=""><figcaption><p>Update GeoDin Licence Service</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (32).png" alt=""><figcaption><p>Update GeoDin Licence Service</p></figcaption></figure>
 
 The installation settings you have made are summarized for you here. Click `Next` to continue.
 
-<figure><img src="../.gitbook/assets/image (37).png" alt=""><figcaption><p>Summary</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (33).png" alt=""><figcaption><p>Summary</p></figcaption></figure>
 
 The installer copies files to the selected installation directories. Please wait for it to complete.
 
