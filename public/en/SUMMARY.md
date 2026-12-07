@@ -49,6 +49,7 @@
 * [Data Sequences (CPT, free-format)](data-collection/import/data-sequences.md)
 * [CSV and Excel Import](importing-data/csv-and-excel-import/README.md)
   * [Complex Measurement Data Import](importing-data/csv-and-excel-import/complex-measurement-data-import.md)
+  * [Importing complex data types in GeoDin – quick reference](importing-data/csv-and-excel-import/importing-complex-data-types-in-geodin-quick-reference.md)
 * [AGS Import](data-collection/import/ags-import.md)
 * [GeoDinML Import](data-collection/import/geodin-ml-import.md)
 * [Cross-Database Object Copying](data-collection/import/cross-database-object-copying.md)
