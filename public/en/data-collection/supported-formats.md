@@ -39,7 +39,7 @@ This page lists every data format GeoDin can read or write, in one place. Use it
 | **PDF**          | -      | Yes    | Borehole logs, cross-sections, and layouts, single or in bulk                                            | [Bulk print and PDF export](../reporting/bulk-print-and-pdf-export.md) |
 | **Leapfrog Geo** | -      | Yes    | Borehole data handed to Leapfrog Geo for 3D modeling                                                     | [Leapfrog Geo export](../integrations/leapfrog-geo-export.md)          |
 | **ArcGIS**       | Yes    | Yes    | Borehole planning and results exchanged with ArcGIS Pro / ArcGIS Online through an Excel-based workflow  | [ArcGIS integration](../integrations/arcgis/overview.md)               |
-| **QGIS**         | Live   | Live   | Direct access to GeoDin databases from inside QGIS via the GeoDinQGIS plugin - no file exchange involved | [GeoDinQGIS plugin for QGIS](../maps/qgis-integration.md)              |
+| **QGIS**         | Live   | Live   | Direct access to GeoDin databases from inside QGIS via the GeoDinQGIS plugin - no file exchange involved | [GeoDinQGIS plugin for QGIS](../integrations/qgis-plugin.md)              |
 
 ***
 
