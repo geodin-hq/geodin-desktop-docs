@@ -142,7 +142,7 @@
 * [Map View Coordinate Picking](maps/map-view-coordinate-picking.md)
 * [Digitizing Objects](maps/digitizing-objects.md)
 * [CAD and GIS Exports](maps/cad-and-gis-exports.md)
-* [QGIS Integration](maps/qgis-integration.md)
+* [GeoDinQGIS plugin for QGIS](maps/qgis-integration.md)
 
 ## Integrations & Plug-ins
 
