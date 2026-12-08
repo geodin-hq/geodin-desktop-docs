@@ -142,7 +142,6 @@
 * [Map View Coordinate Picking](maps/map-view-coordinate-picking.md)
 * [Digitizing Objects](maps/digitizing-objects.md)
 * [CAD and GIS Exports](maps/cad-and-gis-exports.md)
-* [GeoDinQGIS plugin for QGIS](maps/qgis-integration.md)
 
 ## Integrations & Plug-ins
 
@@ -152,6 +151,7 @@
   * [Generate Reports](integrations/arcgis/generate-reports.md)
   * [Attach Reports](integrations/arcgis/attach-reports.md)
   * [Publish to ArcGIS Online](integrations/arcgis/publish-to-arcgis-online.md)
+* [GeoDinQGIS plugin for QGIS](integrations/qgis-plugin.md)
 * [Export to Leapfrog Geo](integrations/leapfrog-geo-export.md)
 * [Installing Plug-ins](plug-ins-and-tools/installing-plug-ins.md)
 * [gINT Converter](plug-ins-and-tools/introduction.md)
