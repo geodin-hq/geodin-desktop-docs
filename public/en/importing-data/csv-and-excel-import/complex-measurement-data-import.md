@@ -136,8 +136,8 @@ The **sub-table** (_Measurement data PS_), which can be expanded by pressing the
 
 In short, the full data of a complex data type always comes in pairs: a master record and the rows of related measurements attached to it. The import of this data into GeoDin likewise occurs in two steps:
 
-* **Step 1** – import the master records.
-* **Step 2** – import the measurement data for the sub-tables attached to the master records.
+* **Step 1** - import the master records.
+* **Step 2** - import the measurement data for the sub-tables attached to the master records.
 
 ![PSD as a complex data type: workbook sheets and where they land](<../../.gitbook/assets/Diagram - PSD as a complex data type.png>)
 
@@ -384,10 +384,10 @@ Example (illustration, not part of the example file): two tests on sample AE-BH-
 
 Master sheet:
 
-| Monitoring point ID        | Offset \[cm] | Depth \[m] | % fines \[%] | … |
+| Monitoring point ID        | Offset \[cm] | Depth \[m] | % fines \[%] | ... |
 | -------------------------- | ------------ | ---------- | ------------ | - |
-| AE-BH-01 : 2 (0.5 - 0.95m) | 0            | 0.5        | 15.6         | … |
-| AE-BH-01 : 2 (0.5 - 0.95m) | 30           | 0.8        | 21.0         | … |
+| AE-BH-01 : 2 (0.5 - 0.95m) | 0            | 0.5        | 15.6         | ... |
+| AE-BH-01 : 2 (0.5 - 0.95m) | 30           | 0.8        | 21.0         | ... |
 
 Sieve sheet:
 
@@ -395,7 +395,7 @@ Sieve sheet:
 | -------------------------- | ------------ | ------------------- | -------------- |
 | AE-BH-01 : 2 (0.5 - 0.95m) | 0            | 0.063               | 15.6           |
 | AE-BH-01 : 2 (0.5 - 0.95m) | 0            | 0.15                | 52.8           |
-| …                          | …            | …                   | …              |
+| ...                          | ...            | ...                   | ...              |
 | AE-BH-01 : 2 (0.5 - 0.95m) | 30           | 0.063               | 21.0           |
 | AE-BH-01 : 2 (0.5 - 0.95m) | 30           | 0.15                | 58.4           |
 
@@ -411,9 +411,9 @@ Master records and sub-table rows can also be kept in a single table. For each s
 
 ![Sheet "3 - Combined": each master row followed by its sieving rows.](<../../.gitbook/assets/Figure 20.jpeg>)
 
-| Monitoring point ID        | Offset \[cm] | Depth \[m] | … | D-max \[mm] | Particle size \[mm] | % passing \[%] |
+| Monitoring point ID        | Offset \[cm] | Depth \[m] | ... | D-max \[mm] | Particle size \[mm] | % passing \[%] |
 | -------------------------- | ------------ | ---------- | - | ----------- | ------------------- | -------------- |
-| AE-BH-01 : 2 (0.5 - 0.95m) | 0            | 0.5        | … | 2           |                     |                |
+| AE-BH-01 : 2 (0.5 - 0.95m) | 0            | 0.5        | ... | 2           |                     |                |
 | AE-BH-01 : 2 (0.5 - 0.95m) |              |            |   |             | 0.063               | 15.6           |
 | AE-BH-01 : 2 (0.5 - 0.95m) |              |            |   |             | 0.15                | 52.8           |
 
