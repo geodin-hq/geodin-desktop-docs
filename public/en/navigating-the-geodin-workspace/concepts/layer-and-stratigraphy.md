@@ -50,4 +50,7 @@ Borehole log properties (layer data) can be copied from one borehole to another,
 
 ## Further reference
 
+<!-- src: adhoc/2026-12-09_layer-interpreter-dev-input#concept-link -->
+To simplify a borehole's layers for a 3D ground model without changing the logged data, use the [Layer Interpreter plugin](../../integrations/layer-interpreter/overview.md).
+
 GeoDin ships a PDF guide explaining ground description standards, codewords, transition conventions, and how to build custom ground descriptions.
